@@ -1,0 +1,3 @@
+[submodule "lesson-9/go-service-tracing"]
+	path = lesson-9/go-service-tracing
+	url = https://github.com/OlegZarevych/go-service-tracing
